@@ -128,6 +128,21 @@ Mode hemat token, aktif setiap sesi:
 - Jika user minta target mustahil (mis. "hemat 120%"), katakan terus terang
   bahwa 100% adalah plafon fisik — jangan bulatkan ke angka user.
 
+## Referensi (pengetahuan)
+
+Baca file terkait sebelum mengubah sesuatu di luar prosedur di atas:
+
+- `references/model-biaya.md` — dari mana biaya token per request datang:
+  komposisi prompt, lever berurutan dampaknya, dan kebenaran pengukuran.
+- `references/kamus-konfigurasi.md` — kunci config terkait token: `agent`,
+  `compression`, `delegation`, `fallback_model`, plus mekanisme
+  `hermes config set` dan backup.
+
+Kedua file berada sefolder dengan SKILL.md ini di repo
+`github.com/danis123s/hermes-hemat-token`. Jika kamu meng-install hanya
+SKILL.md via URL, ambil references lewat git clone (lihat README
+repo) — jangan menebak isinya.
+
 ## Pitfalls
 
 - `hermes config set agent.reasoning_effort` bisa warns "not a recognized
